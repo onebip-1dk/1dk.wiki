@@ -109,8 +109,6 @@ OneDk.getInstance().init(this, R.string.onedk_app_id);
 <a name="step6" />
 ##Showing banners
 
-Showing banners is very easy.
-
 Start creating in the dashboard a new *advertising unit* for your app, with associated type *banner*.
 
 <img src="https://github.com/onebip-1dk/1dk/wiki/images/Android/04.png" width="600px" />
@@ -151,6 +149,47 @@ You can configure *layout_width* and *layout_height* as you prefer: the banner w
 That's it. Your banner will be loaded and shown automatically.
 
 <img src="https://github.com/onebip-1dk/1dk/wiki/images/Android/06.png" width="300px" />
+
+> Once created in the dashboard, a new advertising unit could require few minutes before actually starting to show banners within an Android app.
+
+[Back to top](#top)
+
+<a name="step7" />
+##Showing interstitials
+
+Start creating in the dashboard a new *advertising unit* for your app, with associated type *interstitial*.
+
+<img src="https://github.com/onebip-1dk/1dk/wiki/images/Android/07.png" width="600px" />
+
+Go back to the advertising unit list and copy the id that has been assigned to your new unit.
+
+<img src="https://github.com/onebip-1dk/1dk/wiki/images/Android/08.png" width="600px" />
+
+Copy that id to clipboard. You will need to paste it in your app.
+
+In order to show the interstitial, run following statement in Java code:
+
+```java
+OneDk.getInstance().showInterstitial(this, "<interstitial-id>");
+```
+
+Interstitial id could be literal or a resource.
+
+Literal:
+
+```java
+OneDk.getInstance().showInterstitial(this, "524b0e94-9026-4870-a6f3-aefb7a736d1a");
+```
+
+Resource:
+
+```java
+OneDk.getInstance().showInterstitial(this, R.string.onedk_interstitial_id);
+```
+
+That's it. Interstitial will be loaded and shown to the user.
+
+<img src="https://github.com/onebip-1dk/1dk/wiki/images/Android/09.png" width="300px" />
 
 > Once created in the dashboard, a new advertising unit could require few minutes before actually starting to show banners within an Android app.
 
