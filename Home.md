@@ -1,4 +1,4 @@
-<img src="images/1dk-logo.png" width="300px" /><br>
+<img src="https://github.com/onebip-1dk/1dk/wiki/images/1dk-logo.png" width="300px" />
 
 **Welcome to 1DK Documentation Center!**
 
