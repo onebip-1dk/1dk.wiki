@@ -1,4 +1,13 @@
 <a name="top" />
+##Index
+
+- [Register your app in the dashboard](#step1)
+- [Download 1DK .AAR library](#step2)
+- [Import library into your Android Studio project](#step3)
+- [Add module dependency to your app](#step4)
+- [Init the 1DK](#step5)
+- [Showing banners](#step6)
+- [Showing interstitials](#step7)
 
 <a name="step1" />
 ##Register your app in the dashboard
@@ -8,7 +17,7 @@ Register your app in the [http://1dk-dashboard.onebip.com/](http://1dk-dashboard
 [Back to top](#top)
 
 <a name="step2" />
-##Download the 1DK .AAR library
+##Download 1DK .AAR library
 
 The latest version of the 1DK .AAR library can be downloaded from:
 
@@ -17,7 +26,7 @@ https://github.com/onebip-1dk/1dk/blob/master/android/release/1dk.aar?raw=true
 [Back to top](#top)
 
 <a name="step3" />
-##Import the 1DK .AAR library into your Android Studio project
+##Import library into your Android Studio project
 
 - Open "File > Project Structure".
 
@@ -38,7 +47,7 @@ https://github.com/onebip-1dk/1dk/blob/master/android/release/1dk.aar?raw=true
 [Back to top](#top)
 
 <a name="step4" />
-##Add 1dk module dependency to your app
+##Add module dependency to your app
 
 - Open your app *build.gradle* file
 
