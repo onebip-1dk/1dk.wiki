@@ -268,7 +268,7 @@ OneDk.getInstance().startPurchase(this, item, transactionId, notifyUrl, REQUEST_
 ```
 
 - *transactionId* is a unique id (managed by your app back-end) to keep track of the transaction started by the statement.
-- *notifyUrl* is an URL on your app back-end that will be invoked once the trasaction is completed. Check this document "Notification Parameters" paragraph: http://corporate.onebip.com/docs/Onebip_API.pdf
+- *notifyUrl* is an URL on your app back-end that will be invoked once the trasaction has been successfully completed. Check this document "Notification Parameters" paragraph: http://corporate.onebip.com/docs/Onebip_API.pdf
 
 [Back to top](#top)
 
