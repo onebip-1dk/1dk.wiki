@@ -23,7 +23,7 @@ https://github.com/onebip-1dk/1dk/blob/master/android/release/1dk.aar?raw=true
 
 <img src="https://github.com/onebip-1dk/1dk/wiki/images/Android/01.png" width="600px" />
 
-- Use the '+' icon to add a new module in the project.
+- Use the '+' icon to add a new module to the project.
 
 - Pick "Import .JAR/.AAR Package" and click "Next".
 
@@ -36,3 +36,57 @@ https://github.com/onebip-1dk/1dk/blob/master/android/release/1dk.aar?raw=true
 - Confirm with "Finish" button.
 
 [Back to top](#top)
+
+<a name="step4" />
+##Add 1dk module dependency to your app
+
+- Open your app *build.gradle* file
+
+- Add following lines in the *dependencies* section:
+
+```gradle    
+compile 'com.koushikdutta.ion:ion:2.+'
+compile project(':1dk')
+```
+
+> If you named the .AAR module in a different way than "1dk", change the second line accordingly.
+
+[Back to top](#top)
+
+<a name="step5" />
+##Init the 1DK
+
+You have to init the 1DK once in a app life cycle, with the following line of code:
+
+```java
+OneDk.getInstance().init(this, "<app-id>");
+```
+
+> You have to import class *com.onebip.onedk.OneDk*
+
+*<app-id>* must be replaced with the app id associated to your app when registered in the dashboard.
+
+You can give the app id inline, i.e.
+
+```java
+OneDk.getInstance().init(this, "dfad2ac0-f98c-49a2-bcbd-d658c2d733bc");
+```
+
+or (suggested) you can store it in a separate resource file, i.e.
+
+```xml
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="https://schemas.android.com/tools" tools:ignore="TypographyDashes">
+
+    <string name="onedk_app_id">dfad2ac0-f98c-49a2-bcbd-d658c2d733bc</string>
+
+</resources>
+```
+
+> Since 1DK ids may contain dashes, don't forget to add *xmlns:tools="https://schemas.android.com/tools" tools:ignore="TypographyDashes"* in the root tag of your resource file.
+
+and then init this way:
+
+```java
+OneDk.getInstance().init(this, R.string.onedk_app_id);
+```
