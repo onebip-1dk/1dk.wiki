@@ -141,7 +141,7 @@ You can configure *layout_width* and *layout_height* as you prefer: the banner w
 
 That's it. Your banner will be loaded and shown automatically.
 
-<img src="https://github.com/onebip-1dk/1dk/wiki/images/Android/06.png" width="500px" />
+<img src="https://github.com/onebip-1dk/1dk/wiki/images/Android/06.png" width="300px" />
 
 > Once created in the dashboard, a new advertising unit could require few minutes before actually starting to show banners within an Android app.
 
