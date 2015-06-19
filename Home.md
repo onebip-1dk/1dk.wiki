@@ -8,6 +8,6 @@ If this is your first time hearing about 1DK, we recommend starting with the [1D
 
 **Index**
 
-- [Using the 1DK dashboard](Dashboard.md)
+- [[Dashboard]]: how to use the 1DK dashboard
 
-- [Integration 1DK in an Android Studio project](Android.md)
+- [[Android]]: how to integrate the 1DK Android SDK in an Android Studio project
