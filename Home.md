@@ -1,4 +1,4 @@
-<img src="./images/1dk-logo.png" width="300px" /><br>
+<img src="images/1dk-logo.png" width="300px" /><br>
 
 **Welcome to 1DK Documentation Center!**
 
@@ -8,6 +8,6 @@ If this is your first time hearing about 1DK, we recommend starting with the [1D
 
 **Index**
 
-- [Using the 1DK dashaboard](./Dashboard.md)
+- [Using the 1DK dashaboard](Dashboard.md)
 
-- [Integration 1DK in an Android Studio project](./Android.md)
+- [Integration 1DK in an Android Studio project](Android.md)
