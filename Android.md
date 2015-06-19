@@ -100,15 +100,19 @@ OneDk.getInstance().init(this, R.string.onedk_app_id);
 <a name="step6" />
 ##Showing banners
 
-Showing banners is a very easy. The first you have to do is to create in the dashboard a new *advertising unit* for your app , with associated type *banner*.
+Showing banners is very easy.
+
+Start creating in the dashboard a new *advertising unit* for your app, with associated type *banner*.
 
 <img src="https://github.com/onebip-1dk/1dk/wiki/images/Android/04.png" width="600px" />
 
-Back to the list and copy the id that has been assigned to the unit.
+Go back to the advertising unit list and copy the id that has been assigned to your new unit.
 
 <img src="https://github.com/onebip-1dk/1dk/wiki/images/Android/05.png" width="600px" />
 
-Transfer this id in your app. You can use it literally, or you can store it in a resource file, as we already suggested to do for the app id:
+Copy that id to clipboard. You will need to paste it in your app.
+
+You can use it literally, or you can store the id in a XML resource file, as we already suggested to do for the app id:
 
 ```xml
 <?xml version="1.0" encoding="utf-8"?>
@@ -120,7 +124,7 @@ Transfer this id in your app. You can use it literally, or you can store it in a
 </resources>
 ```
 
-Now all you have to do in order to show the banner is to add few lines in the proper XML layout file, in the exact place you want it to appear. This is the reference model:
+In order to show the banner, add the following View inside your XML layout:
 
 ```xml
 <com.onebip.onedk.Banner
@@ -129,13 +133,15 @@ Now all you have to do in order to show the banner is to add few lines in the pr
     app:bannerId="@string/onedk_banner_id"/>
 ```
 
-You can configure *layout_width* and *layout_height* as you prefer.
+You can configure *layout_width* and *layout_height* as you prefer: the banner will be auto-scaled accordingly.
 
 > In order to use the *app:bannerId* attribute in your XML layout, add this attribute to its root tag:
 > 
 > `xmlns:app="http://schemas.android.com/apk/res-auto"`
 
 That's it. Your banner will be loaded and shown automatically.
+
+<img src="https://github.com/onebip-1dk/1dk/wiki/images/Android/06.png" width="500px" />
 
 > Once created in the dashboard, a new advertising unit could require few minutes before actually starting to show banners within an Android app.
 
