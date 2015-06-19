@@ -72,7 +72,7 @@ You can give the app id inline, i.e.
 OneDk.getInstance().init(this, "dfad2ac0-f98c-49a2-bcbd-d658c2d733bc");
 ```
 
-or (suggested) you can store it in a separate resource file, i.e.
+or (strongly suggested) you can store it in a separate resource file, i.e.
 
 ```xml
 <?xml version="1.0" encoding="utf-8"?>
@@ -82,13 +82,60 @@ or (suggested) you can store it in a separate resource file, i.e.
 
 </resources>
 ```
+
 and then init this way:
 
 ```java
 OneDk.getInstance().init(this, R.string.onedk_app_id);
 ```
 
-> Since 1DK ids may contain dashes, don't forget to add 
+> Since 1DK ids may contain dashes, don't forget to add this
+>  
 > `xmlns:tools="https://schemas.android.com/tools" tools:ignore="TypographyDashes"`
-> in the root tag of your resource file.
+> 
+> to the root tag of your resource file.
+
+[Back to top](#top)
+
+<a name="step6" />
+##Showing banners
+
+Showing banners is a very easy. The first you have to do is to create in the dashboard a new *advertising unit* for your app , with associated type *banner*.
+
+<img src="https://github.com/onebip-1dk/1dk/wiki/images/Android/04.png" width="600px" />
+
+Back to the list and copy the id that has been assigned to the unit.
+
+<img src="https://github.com/onebip-1dk/1dk/wiki/images/Android/05.png" width="600px" />
+
+Transfer this id in your app. You can use it literally, or you can store it in a resource file, as we already suggested to do for the app id:
+
+```xml
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="https://schemas.android.com/tools" tools:ignore="TypographyDashes">
+
+    <string name="onedk_app_id">dfad2ac0-f98c-49a2-bcbd-d658c2d733bc</string>
+    <string name="onedk_banner_id">286ceb25-5fec-42a2-a3e3-96a45554f93c</string>
+
+</resources>
+```
+
+Now all you have to do in order to show the banner is to add few lines in the proper XML layout file, in the exact place you want it to appear. This is the reference model:
+
+```xml
+<com.onebip.onedk.Banner
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    app:bannerId="@string/onedk_banner_id"/>
+```
+
+You can configure *layout_width* and *layout_height* as you prefer.
+
+> In order to use the *app:bannerId* attribute in your XML layout, add this attribute to its root tag:
+> 
+> `xmlns:app="http://schemas.android.com/apk/res-auto"`
+
+That's it. Your banner will be loaded and shown automatically.
+
+> Once created in the dashboard, a new advertising unit could require few minutes before actually starting to show banners within an Android app.
 
