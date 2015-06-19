@@ -8,6 +8,9 @@
 - [Init the 1DK](#step5)
 - [Showing banners](#step6)
 - [Showing interstitials](#step7)
+- [Purchasable Items](#step8)
+- [Securing purchases](#step9)
+- [Example app](#step10)
 
 <a name="step1" />
 ##Register your app in the dashboard
@@ -192,4 +195,80 @@ That's it. Interstitial will be loaded and shown to the user.
 <img src="https://github.com/onebip-1dk/1dk/wiki/images/Android/09.png" width="300px" />
 
 > Once created in the dashboard, a new advertising unit could require few minutes before actually starting to show banners within an Android app.
+
+[Back to top](#top)
+
+<a name="step8" />
+##Purchasable Items
+
+Purchasable items need to be configured in the dashboard. Create a list of items, give them a name, a description and a price. See [[Dashboard]] for further informations.
+
+<img src="https://github.com/onebip-1dk/1dk/wiki/images/Android/10.png" width="600px" />
+
+You can load configured purchasable items for your app with following code:
+
+```java
+OneDk.getInstance().loadPurchasableItems(new OneDk.PurchasableItemsCallback() {
+    @Override
+    public void onCompleted(final List<PurchasableItem> purchasableItems) {
+		// items available!
+    }
+
+    @Override
+    public void onError() {
+		// error while loading...
+    }
+});
+```
+
+Each *PurchasableItem* (complete name *com.onebip.onedk.PurchasableItem*) contains following information:
+
+- ID
+- Name
+- Description
+
+You can use retrieved list to build a paywall and propose given offers to the user.
+
+<img src="https://github.com/onebip-1dk/1dk/wiki/images/Android/11.png" width="300px" />
+
+When an offer is selected, you can start the purchase this way:
+
+```java
+OneDk.getInstance().startPurchase(PurchaseActivity.this, item, REQUEST_CODE_PURCHASE);
+```
+
+The control is then passed to 1DK, which takes care of the payment.
+
+<img src="https://github.com/onebip-1dk/1dk/wiki/images/Android/12.png" width="300px" />
+
+Once completed, you can check the result:
+
+```java
+@Override
+protected void onActivityResult(int requestCode, int resultCode, Intent data) {
+    if (requestCode == REQUEST_CODE_PURCHASE) {
+        if (resultCode == RESULT_OK) {
+            // Purchase completed
+        } else {
+            // Purchase failed or cancelled by the user
+        }
+    }
+}
+```
+
+[Back to top](#top)
+
+<a name="step9" />
+##Securing purchases
+
+[Back to top](#top)
+
+<a name="step10" />
+##Example app
+
+An example app (with source code) demonstrating all features described above is available here:
+
+https://github.com/onebip-1dk/1dk-android-example
+
+[Back to top](#top)
 
