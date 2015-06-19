@@ -234,7 +234,7 @@ You can use retrieved list to build a paywall and propose given offers to the us
 When an offer is selected, you can start the purchase this way:
 
 ```java
-OneDk.getInstance().startPurchase(PurchaseActivity.this, item, REQUEST_CODE_PURCHASE);
+OneDk.getInstance().startPurchase(this, item, REQUEST_CODE_PURCHASE);
 ```
 
 The control is then passed to 1DK, which takes care of the payment.
@@ -260,6 +260,15 @@ protected void onActivityResult(int requestCode, int resultCode, Intent data) {
 
 <a name="step9" />
 ##Securing purchases
+
+In order to implement a server-to-server secure check for each purchase, you can start the purchase with a couple of parameters more:
+
+```java
+OneDk.getInstance().startPurchase(this, item, transactionId, notifyUrl, REQUEST_CODE_PURCHASE);
+```
+
+- *transactionId* is a unique id (managed by your app back-end) to keep track of the transaction started by the statement.
+- *notifyUrl* is an URL on your app back-end that will be invoked once the trasaction is completed. Check this document "Notification Parameters" paragraph: http://corporate.onebip.com/docs/Onebip_API.pdf
 
 [Back to top](#top)
 
