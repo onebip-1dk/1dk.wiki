@@ -82,11 +82,13 @@ or (suggested) you can store it in a separate resource file, i.e.
 
 </resources>
 ```
-
-> Since 1DK ids may contain dashes, don't forget to add *xmlns:tools="https://schemas.android.com/tools" tools:ignore="TypographyDashes"* in the root tag of your resource file.
-
 and then init this way:
 
 ```java
 OneDk.getInstance().init(this, R.string.onedk_app_id);
 ```
+
+> Since 1DK ids may contain dashes, don't forget to add 
+> `xmlns:tools="https://schemas.android.com/tools" tools:ignore="TypographyDashes"`
+> in the root tag of your resource file.
+
