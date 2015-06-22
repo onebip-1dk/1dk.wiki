@@ -14,7 +14,7 @@
 
 <a name="step1" />
 ##Console introduction
- If you are a developer and you want to start to **monetize** with your apps immediately, **1DK** is the perfect solution for you. With the various sections of dashboard it'll be very simple to:
+ If you are a developer and you want to start to **monetize** with your apps immediately, **1DK** is the perfect solution for you. With the **1DK** dashboard it'll be very simple to:
 
 
 - Check the performance and revenues of your Apps through the "**Revenues**" section. Immediately you can monitor all revenues from in app purchases and advertising. The graph displays revenues over time and with a simple filter it's possible to select the time period to be considered.
