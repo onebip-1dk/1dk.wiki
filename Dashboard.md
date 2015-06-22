@@ -17,19 +17,18 @@
  If you are a developer and you want to start to **monetize** with your apps immediately, **1DK** is the perfect solution for you. Through the various sections of dashboard it'll be very simple to:
 
 
-- check the performance of your revenue through the "**Revenues**" section. 
-- Immediatelly you can monitor all revenue due to purchases in the app and through advertising. The graph displays revenues over time and with a simple filter it's possible to select the time period to be considered.
-- In the "**Analytics**", available soon, will be showed  detailed reports about the distribution and the uses of the various applications. Detailed statistics will help you and guide you to target and enhance applications day after day.
-- Via the "**App**" will be able to create applications to be integrated into 1DK universe . 
-- Once you create an app you can, via the sections "**Purchase**" and "**Advertise**" to create products to be made available inside the app or same advertising items as Banner or Interstitial.
-- The "**Rules**" is the brain of the platform, and enable you to maximize the gains for each app, or through intelligent learning use by end users or through configurable rules of distribution and optimization of sales prices.
+- Check the performance and revenues of your Apps through the "**Revenues**" section. Immediatelly you can monitor all revenues due to in app purchases and through advertising. The graph displays revenues over time and with a simple filter it's possible to select the time period to be considered.
+- In the "**Analytics**", available soon, will be showed  detailed reports about the distribution and the uses of the various applications. Detailed statistics will help and guide you to target and enhance applications day after day.
+- "**App**" section allows to create applications to be integrated into **1DK** environment. 
+- Once you create an app you can, in the sections "**Purchase**" and "**Advertise**" to create products to be made available inside the app or advertising items as Banner or Interstitial.
+- The "**Rules**" is the brain of the platform, and allows to maximize the gains for each app, through intelligent learning of users utilizations or through configurable rules of distribution and optimization of sales prices.
 
 
 [Back to top](#top)
 
 <a name="step2" />
 ##Request developer account
-To start now to monetize through **1DK** the first step is to make the request to create a developer account. Just log on via the browser page [http://1dk.onebip.com/](http://1dk.onebip.com/ "http://1dk.onebip.com/"), enter your email and click on the "Join now". Shortly you receive your login credentials to the platform from the staff team.
+To start now to monetize through **1DK** the first step is to request a new developer account. Just log on via the browser to page [http://1dk.onebip.com/](http://1dk.onebip.com/ "http://1dk.onebip.com/"), enter your email and click on "Join now". Shortly you receive your login credentials to the platform from the staff team.
 
 
 
@@ -37,7 +36,7 @@ To start now to monetize through **1DK** the first step is to make the request t
 
 <a name="step3" />
 ##Access to the console
-Once you have the credentials you just have to access the console 1DK and start to monetize. Just connect with the browser to the address [http://1dk-dashboard.onebip.com/](http://1dk-dashboard.onebip.com/ "http://1dk-dashboard.onebip.com/") and do login.
+Once you have the credentials go to the **1DK** console and start to monetize. Just connect with the browser to the address [http://1dk-dashboard.onebip.com/](http://1dk-dashboard.onebip.com/ "http://1dk-dashboard.onebip.com/") and do login.
 
 <br/>
 
@@ -49,7 +48,7 @@ Once you have the credentials you just have to access the console 1DK and start 
 
 <a name="step4" />
 ##Revenues
-The first menu item in the console of 1DK is "**Revenues**", and contains a recap of gains obtained through the purchase in the app of your articles and through the advertising, either in tabular form or through the graphic detail.
+The first menu item in the console is "**Revenues**", and contains a recap of gains obtained through the purchase in the app of your articles and through the advertising, either in tabular form and graphic detail.
 Using the filters "*Start Date*" *and "End Date*" you can select the time interval preferred to have the detail of the trend for that period.
 
 <br/>
@@ -60,20 +59,20 @@ Using the filters "*Start Date*" *and "End Date*" you can select the time interv
 
 <a name="step5" />
 ##Analytics
-Section "**Analytics**", which will soon be available, will contain detailed reports of the use of your applications. Not only allows to measure sales and conversions, but will also provide updated data on how users will use the app, where they'll download and what you can do to encourage and increase the spread.
+Section "**Analytics**", which will soon be available, will contains detailed reports of the use of your applications. Not only allows to measure sales and conversions, but will also provide updated data on how users will use the app, where they'll download and what you can do to encourage and increase the spread.
 
 [Back to top](#top)
 
 <a name="step6" />
 ##Apps
 
-App section shows the list of applications already created, through a recap table showing the name of the application and its "*AppId*" generated by the platform, and the ability to create new ones.
+App section shows the list of applications already created, through a recap table showing the *name* of the application and its "*AppId*" generated by the platform, and the function to create new ones.
 
 <br/>
 
 <img src="https://github.com/onebip-1dk/1dk/wiki/images/Dashboard/apps_1.png" width="600px" />
 
- By clicking on the "*+Add App*" you must provide the *name* of the app (required), the *PackageID* application (required ex "com.test.app for andorid applications), select from drop-down menu the main *category* of the application to improve "targhettizzazione?", and the possibility to specify the *subcategories* of the application (for a maximum of three).
+ By clicking on the "*+Add App*" you must provide the *name* of the app (required), the *PackageID* application (required ex "com.test.app for andorid applications), select from drop-down menu the main *category* of the application to improve targeting, and the possibility to specify the *subcategories* of the application (for a maximum of three).
 By clicking on the button "*Add App*" the application will be ready for use.
 <br/>
 
@@ -83,8 +82,8 @@ By clicking on the button "*Add App*" the application will be ready for use.
 
 <a name="step7" />
 ##Purchase
-In the Purchase section you can select the application for which you want to create products for sale within the application itself.
-In the table are, if already configured, the items to be sold and for each ones are shown the generated ID assigned by the system, the name and the description of the article. 
+In the Purchase section you can select the application for which you want to create products to sale within the application itself.
+In the table are, if already configured, the items to be sold and for each ones are shown the generated *ID* assigned by the system, the *name* and the *description* of the article. 
 <br/>
 
 <img src="https://github.com/onebip-1dk/1dk/wiki/images/Dashboard/purchase_1.png" width="600px" />
@@ -101,9 +100,9 @@ Any time you can instead insert a new element by "+ Add Item", for which you nee
 
 - "*Adapt to Cost Of Live*": if selected allows the system to adjust the price of the cost of living in the country where it will be sold.
 
-- "*Low Price*": if the "Adapt to cost of life" is enabled, the system will change the selling price using this area as a lower limit. To be expressed in euro cents
+- "*Low Price*": if the "Adapt to cost of life" is enabled, the system will change the selling price using this field as a lower limit. To be expressed in euro cents
 
-- "*Maximum Price*": if the "Adapt to cost of life" is enabled, the system will change the selling price using this area as the upper limit. To be expressed in euro cents
+- "*Maximum Price*": if the "Adapt to cost of life" is enabled, the system will change the selling price using this field as the upper limit. To be expressed in euro cents
 
 Select in the end "*Add*" to complete the process of article creation.
 <br/>
@@ -114,19 +113,19 @@ Select in the end "*Add*" to complete the process of article creation.
 
 <a name="step8" />
 ##Advertise
-In the "**Advertise**" section you can select the application for which you want to create items to be included as advertising unit like Interstitial or Banner type.
-In the table are, if already configured, elements of advertising already created and for each ones are shown the *ID* generated by the system, the name of the unit and the *type*, "I" for interstitial and "B" for banners. By functions "Edit" and "Delete" you can modify the data already inserted or deleted an item from the catalogue, while the "</> Code" shows a snippet of code of the unit itself to be integrated inside the application to ensure the correct behavior.
+In the "**Advertise**" section you can select the application for which you want to create items to be included as advertising unit like Interstitial or Banner.
+In the table are, if already configured, elements of advertising already created and for each ones are shown the *ID* generated by the system, the *name* of the unit and the *type*, "I" for interstitial and "B" for banners. By functions "Edit" and "Delete" you can modify the data already inserted or delete an item from the catalogue, while the "</> Code" shows a snippet of code of the unit itself to be integrated inside the application to ensure the correct behavior.
 
 <img src="https://github.com/onebip-1dk/1dk/wiki/images/Dashboard/advertise_1.png" width="600px" />
 At any time you can instead enter a new line item by "+ Add adversiting Unit", for which you need to enter:
 
 
-- "*Name*": name of the ad (required but not displayed to the end user).
+- "*Name*": name of the advertising unit (required but not displayed to the end user).
 
 
-- "*Type*": the type of ad unit, which can be either Banner or Interstitial type (required).
+- "*Type*": the type of advertising unit, which can be either Banner or Interstitial type (required).
 
-Select in order "Add" to complete the process of creating.
+Select in the end "Add Unit" to complete the process of creating.
 <br/>
 
 <img src="https://github.com/onebip-1dk/1dk/wiki/images/Dashboard/advertise_2.png" width="600px" />
@@ -137,12 +136,13 @@ Select in order "Add" to complete the process of creating.
 <a name="step9" />
 ##Rules
 
-Through the "**Rules**", available soon, you will be able to analyze and optimize through machine learning platform and the custom rules "targhettizzazione???" and monetization of your applications
+Through the "**Rules**", available soon, you will be able to analyze and optimize through machine learning platform and the custom rules to improve targeting and monetization of your applications.
+
 [Back to top](#top)
 
 <a name="step10" />
 ##Resource center
-The "**Resource Center**" contains everything you need to know to start monetizing IMMEDIATELY with 1DK. Introductory videos, the Android SDK and the documentation is only part of materials available  to support and to guide you in the world of monetization.
+The "**Resource Center**" contains everything you need to know to start monetizing IMMEDIATELY with **1DK**. Introductory videos, the Android SDK and the documentation is only part of materials available  to support and to guide you in the world of **1DK** monetization.
 <br/>
 <img src="https://github.com/onebip-1dk/1dk/wiki/images/Dashboard/resources_center.png" width="600px" />
 
