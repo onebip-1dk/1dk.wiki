@@ -30,14 +30,14 @@
 ##Access to the console
 
 
-<img src="https://github.com/onebip-1dk/1dk/wiki/images/Android/01.png" width="600px" />
+<img src="https://github.com/onebip-1dk/1dk/wiki/images/Dashboard/login.png" width="600px" />
 
 
 [Back to top](#top)
 
 <a name="step4" />
 ##Revenues
-
+<img src="https://github.com/onebip-1dk/1dk/wiki/images/Dashboard/revenues.png" width="600px" />
 
 
 [Back to top](#top)
@@ -50,21 +50,24 @@
 
 <a name="step6" />
 ##Apps
+<img src="https://github.com/onebip-1dk/1dk/wiki/images/Dashboard/apps_1.png" width="600px" />
 
-
+<img src="https://github.com/onebip-1dk/1dk/wiki/images/Dashboard/apps_2.png" width="600px" />
 
 [Back to top](#top)
 
 <a name="step7" />
 ##Purchase
-
+<img src="https://github.com/onebip-1dk/1dk/wiki/images/Dashboard/purchase_1.png" width="600px" />
+<img src="https://github.com/onebip-1dk/1dk/wiki/images/Dashboard/purchase_2.png" width="600px" />
 [Back to top](#top)
 
 
 
 <a name="step8" />
 ##Advertise
-
+<img src="https://github.com/onebip-1dk/1dk/wiki/images/Dashboard/advertise_1.png" width="600px" />
+<img src="https://github.com/onebip-1dk/1dk/wiki/images/Dashboard/advertise_2.png" width="600px" />
 
 [Back to top](#top)
 
@@ -76,7 +79,8 @@
 
 <a name="step10" />
 ##Resource center
-
+<img src="https://github.com/onebip-1dk/1dk/wiki/images/Dashboard/resources_center.png" width="600px" />
 
 
 [Back to top](#top)
+
