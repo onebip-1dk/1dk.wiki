@@ -31,7 +31,6 @@
 To start now to monetize through **1DK** the first step is to request a new developer account. Just log on with the browser at [http://1dk.onebip.com/](http://1dk.onebip.com/ "http://1dk.onebip.com/"), enter your email and click on "Join now". Shortly you'll receive your login credentials to the platform from the **1DK** staff.
 
 
-
 [Back to top](#top)
 
 <a name="step3" />
@@ -91,7 +90,6 @@ In the table, if already configured, there are the items to be sold. For each   
 With the functions "Edit" and "Delete" you can modify the data already entered or delete the item from the catalogue.
 At any time you can instead insert a new element by clicking "*+ Add Item*", for which you need to enter:
 
-
 - "*Name*": the name of the item (required) that will be shown to the final user.
 
 - "*Description*": text description of the article (required) which will be shown to the final user.
@@ -106,9 +104,10 @@ At any time you can instead insert a new element by clicking "*+ Add Item*", for
 
 Select in the end "*Add*" to complete the process of article creation.
 <br/>
-<img src="https://github.com/onebip-1dk/1dk/wiki/images/Dashboard/purchase_2.png" width="600px" />
-[Back to top](#top)
 
+<img src="https://github.com/onebip-1dk/1dk/wiki/images/Dashboard/purchase_2.png" width="600px" />
+
+[Back to top](#top)
 
 
 <a name="step8" />
