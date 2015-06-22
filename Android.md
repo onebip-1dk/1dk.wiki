@@ -256,6 +256,22 @@ protected void onActivityResult(int requestCode, int resultCode, Intent data) {
 }
 ```
 
+If you prefer, you can avoid loading the full list of items and load only a specific one by calling its id:
+
+```java
+OneDk.getInstance().loadPurchasableItem("<purchasable-item-id>", new OneDk.PurchasableItemCallback() {
+    @Override
+    public void onCompleted(PurchasableItem purchasableItem) {
+		// item available!
+    }
+
+    @Override
+    public void onError() {
+		// error while loading...
+    }
+});
+```
+
 [Back to top](#top)
 
 <a name="step9" />
