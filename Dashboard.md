@@ -72,7 +72,7 @@ App section shows the list of applications already created, through a recap tabl
 
 <img src="https://github.com/onebip-1dk/1dk/wiki/images/Dashboard/apps_1.png" width="600px" />
 
- By clicking on the "*+Add App*" you must provide the *name* of the app (required), the *PackageID* application (required ex "com.test.app for andorid applications), select from drop-down menu the main *category* of the application to improve targeting, and the possibility to specify the *subcategories* of the application (for a maximum of three).
+ By clicking on the "*+Add App*" you must provide the *name* of the app (required), the *PackageID* application (required, for ex: "com.test.app for andorid applications), select from drop-down menu the main *category* of the application to improve targeting, and the possibility to specify the *subcategories* of the application (for a maximum of three).
 By clicking on the button "*Add App*" the application will be ready for use.
 <br/>
 
