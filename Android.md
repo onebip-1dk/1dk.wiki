@@ -1,6 +1,7 @@
 <a name="top" />
 ##Index
 
+- [Requirements](#step0)
 - [Register your app in the dashboard](#step1)
 - [Download 1DK .AAR library](#step2)
 - [Import library into your Android Studio project](#step3)
@@ -11,6 +12,15 @@
 - [Purchasable Items](#step8)
 - [Securing purchases](#step9)
 - [Example app](#step10)
+
+<a name="step0" />
+##Requirements
+
+- Android API Level 15+
+- Android Build Tools 22+
+- Android Studio 1.3+
+
+[Back to top](#top)
 
 <a name="step1" />
 ##Register your app in the dashboard
