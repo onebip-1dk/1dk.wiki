@@ -71,8 +71,8 @@ The **App** section shows the list of applications already created, through a re
 
 <img src="https://github.com/onebip-1dk/1dk/wiki/images/Dashboard/apps_1_1.png" width="600px" />
 
- By clicking on the "*+Add App*" you must provide the *name* of the app (required), the *PackageID* of the application (required) (ex "*com.test.app* for andorid applications), select from the drop-down menu the main *category* of the application to improve targeting, and the possibility to specify the *subcategories* of the application (for a maximum of three).<br/>
- You can define a value for the CPM which you would like to use as sell price for your advertising units in your app: video placements and banner/interstitial placements have their own value.<br/>
+ By clicking on the "*+Add App*" you must provide the *name* of the app (required), the *PackageID* of the application (required) (ex "*com.test.app*" for android applications), select from the drop-down menu the main *category* of the application to improve targeting, and the possibility to specify the *subcategories* of the application (for a maximum of three).<br/>
+ You can define a value for the CPM (in euro cents) which you would like to use as sell price for your advertising units in your app: video placements and banner/interstitial placements have their own value. If you don't specify any value, the system will set it at a default value of 100 euro cents (1&euro;).<br/>
 By clicking on the button "*Add App*" the application will be ready for use.
 <br/>
 
