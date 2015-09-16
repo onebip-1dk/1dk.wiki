@@ -125,7 +125,7 @@ At any time you can instead enter a new item by clicking "+ Add adversiting Unit
 - "*Name*": name of the advertising unit (required but not displayed to the end user).
 
 
-- "*Type*": the type of advertising unit, which can be either Banner or Interstitial (required).
+- "*Type*": the type of advertising unit, which can be either Banner, Interstitial or Video (required).
 
 Select in the end "Add Unit" to complete the creating process.
 
