@@ -9,9 +9,10 @@
 - [Init the 1DK](#step5)
 - [Showing banners](#step6)
 - [Showing interstitials](#step7)
-- [Purchasable Items](#step8)
-- [Securing purchases](#step9)
-- [Example app](#step10)
+- [Showing videos](#step8)
+- [Purchasable Items](#step9)
+- [Securing purchases](#step10)
+- [Example app](#step11)
 
 <a name="step0" />
 ##Requirements
@@ -209,11 +210,50 @@ That's it. Interstitial will be loaded and shown to the user.
 [Back to top](#top)
 
 <a name="step8" />
+##Showing videos
+
+Start creating in the dashboard a new *advertising unit* for your app, with associated type *video*.
+
+<img src="https://github.com/onebip-1dk/1dk/wiki/images/Android/09.png" width="600px" />
+
+Go back to the advertising unit list and copy the id that has been assigned to your new unit.
+
+<img src="https://github.com/onebip-1dk/1dk/wiki/images/Android/10.png" width="600px" />
+
+Copy that id to clipboard. You will need to paste it in your app.
+
+In order to show the interstitial, run following statement in Java code:
+
+```java
+OneDk.getInstance().showVideo(this, "<video-id>");
+```
+
+Video id could be literal or a resource.
+
+Literal:
+
+```java
+OneDk.getInstance().showInterstitial(this, "f04b2a44-b747-4788-b762-c9fd9e110847");
+```
+
+Resource:
+
+```java
+OneDk.getInstance().showInterstitial(this, R.string.onedk_video_id);
+```
+
+That's it. The video ad will be loaded and shown to the user.
+
+> Once created in the dashboard, a new advertising unit could require few minutes before actually starting to show videos within an Android app.
+
+[Back to top](#top)
+
+<a name="step9" />
 ##Purchasable Items
 
 Purchasable items need to be configured in the dashboard. Create a list of items, give them a name, a description and a price. See [[Dashboard]] for further informations.
 
-<img src="https://github.com/onebip-1dk/1dk/wiki/images/Android/10.png" width="600px" />
+<img src="https://github.com/onebip-1dk/1dk/wiki/images/Android/12.png" width="600px" />
 
 You can load configured purchasable items for your app with following code:
 
@@ -239,7 +279,7 @@ Each *PurchasableItem* (complete name *com.onebip.onedk.PurchasableItem*) contai
 
 You can use retrieved list to build a paywall and propose given offers to the user.
 
-<img src="https://github.com/onebip-1dk/1dk/wiki/images/Android/11.png" width="300px" />
+<img src="https://github.com/onebip-1dk/1dk/wiki/images/Android/13.png" width="300px" />
 
 When an offer is selected, you can start the purchase this way:
 
@@ -249,7 +289,7 @@ OneDk.getInstance().startPurchase(this, item, REQUEST_CODE_PURCHASE);
 
 The control is then passed to 1DK, which takes care of the payment.
 
-<img src="https://github.com/onebip-1dk/1dk/wiki/images/Android/12.png" width="300px" />
+<img src="https://github.com/onebip-1dk/1dk/wiki/images/Android/14.png" width="300px" />
 
 Once completed, you can check the result:
 
@@ -284,7 +324,7 @@ OneDk.getInstance().loadPurchasableItem("<purchasable-item-id>", new OneDk.Purch
 
 [Back to top](#top)
 
-<a name="step9" />
+<a name="step10" />
 ##Securing purchases
 
 In order to implement a server-to-server secure check for each purchase, you can start the purchase with a couple of parameters more:
@@ -298,7 +338,7 @@ OneDk.getInstance().startPurchase(this, item, transactionId, notifyUrl, REQUEST_
 
 [Back to top](#top)
 
-<a name="step10" />
+<a name="step11" />
 ##Example app
 
 An example app (with source code) demonstrating all features described above is available here:
