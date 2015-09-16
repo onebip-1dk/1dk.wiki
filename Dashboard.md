@@ -51,7 +51,7 @@ The first menu item in the console is "**Revenues**", and contains a recap of ga
 Using the filters "*Start Date*" and "*End Date*" you can select the time interval preferred to have the detail of the trend for that period.
 
 <br/>
-<img src="https://github.com/onebip-1dk/1dk/wiki/images/Dashboard/revenues.png" width="600px" />
+<img src="https://github.com/onebip-1dk/1dk/wiki/images/Dashboard/revenues_1.png" width="600px" />
 
 
 [Back to top](#top)
@@ -69,13 +69,14 @@ The **App** section shows the list of applications already created, through a re
 
 <br/>
 
-<img src="https://github.com/onebip-1dk/1dk/wiki/images/Dashboard/apps_1.png" width="600px" />
+<img src="https://github.com/onebip-1dk/1dk/wiki/images/Dashboard/apps_1_1.png" width="600px" />
 
- By clicking on the "*+Add App*" you must provide the *name* of the app (required), the *PackageID* of the application (required) (ex "*com.test.app* for andorid applications), select from the drop-down menu the main *category* of the application to improve targeting, and the possibility to specify the *subcategories* of the application (for a maximum of three).
+ By clicking on the "*+Add App*" you must provide the *name* of the app (required), the *PackageID* of the application (required) (ex "*com.test.app* for andorid applications), select from the drop-down menu the main *category* of the application to improve targeting, and the possibility to specify the *subcategories* of the application (for a maximum of three).<br/>
+ You can define a value for the CPM which you would like to use as sell price for your advertising units in your app: video placements and banner/interstitial placements have their own value.<br/>
 By clicking on the button "*Add App*" the application will be ready for use.
 <br/>
 
-<img src="https://github.com/onebip-1dk/1dk/wiki/images/Dashboard/apps_2.png" width="600px" />
+<img src="https://github.com/onebip-1dk/1dk/wiki/images/Dashboard/apps_2_1.png" width="600px" />
 
 [Back to top](#top)
 
