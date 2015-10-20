@@ -233,18 +233,34 @@ Video id could be literal or a resource.
 Literal:
 
 ```java
-OneDk.getInstance().showInterstitial(this, "f04b2a44-b747-4788-b762-c9fd9e110847");
+OneDk.getInstance().showVideo(this, "f04b2a44-b747-4788-b762-c9fd9e110847");
 ```
 
 Resource:
 
 ```java
-OneDk.getInstance().showInterstitial(this, R.string.onedk_video_id);
+OneDk.getInstance().showVideo(this, R.string.onedk_video_id);
 ```
 
 That's it. The video ad will be loaded and shown to the user.
 
 > Once created in the dashboard, a new advertising unit could require few minutes before actually starting to show videos within an Android app.
+
+You can aldo preload a video (i.e. when app starts) for being played later. *Use prepareVideo()* instead of *shownVideo()*:
+
+```java
+OneDk.getInstance().prepareVideo(this, "<video-id>", new OneDk.VideoCallback() {
+  @Override
+  public void onVideoReady(OneDk.Video video) {
+    // you can play immediately with video.start()
+    // or save the video reference for being played later
+  }
+  @Override
+  public void onVideoError() {
+    // error while loading video ad
+  }
+});
+```
 
 [Back to top](#top)
 
