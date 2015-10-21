@@ -246,7 +246,7 @@ That's it. The video ad will be loaded and shown to the user.
 
 > Once created in the dashboard, a new advertising unit could require few minutes before actually starting to show videos within an Android app.
 
-You can also preload a video (i.e. when app starts) for being played later. *Use prepareVideo()* instead of *shownVideo()*:
+You can also preload a video (i.e. when app starts) for being played later. Use *prepareVideo()* instead of *shownVideo()*:
 
 ```java
 OneDk.getInstance().prepareVideo(this, "<video-id>", new OneDk.VideoCallback() {
